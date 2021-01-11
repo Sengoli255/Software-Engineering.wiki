@@ -5,35 +5,35 @@ i.	PREPARING THE PROJECT BUDGET
 * Analyzing tools to be used
 
 ii.	GATHERING SYSTEM AND USER REQUIREMENT
-	Conducting interview/questionnaire to obtain data from user
-	Identifying functional requirements
-	Identifying non-functional requirements
-	Preparing requirement specification document.
+* Conducting interview/questionnaire to obtain data from user
+* Identifying functional requirements
+* Identifying non-functional requirements
+* Preparing requirement specification document.
 
 iii.	DESIGNING SYSTEM DATABASE
-	Designing entity relationship diagram (ERD)
-	Designing Relational data  model
-	Doing normalization
-	Preparing the design document
+* Designing entity relationship diagram (ERD)
+* Designing Relational data  model
+* Doing normalization
+* Preparing the design document
 
 iv.	DESIGN  OTHER SYSTEM DIAGRAM
-	Designing use case diagram
-	Designing dataflow diagram
-	Preparing design document
+* Designing use case diagram
+* Designing data flow diagram
+* Preparing design document
 
 v.	DESIGNING AND IMPLEMENTING USER INTERFACES
-	Designing user interfaces
-	Coding user interfaces
+* Designing user interfaces
+* Coding user interfaces
 
 vi.	IMPLEMENTING DATABASE
-	Using MySQL database to implement the database
+* Using MySQL database to implement the database
 
 vii.	TESTING THE SYSTEM
-	Unit testing
-	Integration testing
-	System testing
+* Unit testing
+* Integration testing
+* System testing
  
 viii.	DOCUMENTING THE SYSTEM
-	Preparing user manual
-	Preparing configuration document.
+* Preparing user manual
+* Preparing configuration document.
 
