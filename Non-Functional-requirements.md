@@ -31,5 +31,5 @@
 
 19.The precision of calculations with derived data shall be at the same degree of precision as the originating source data
 
-[LIST OF FUNCTIONAL REQUIREMENT](full-URL-of-wiki-page).
+[LIST OF FUNCTIONAL REQUIREMENT](https://github.com/Sengoli255/Software-Engineering/wiki/System-Requirements).
 
