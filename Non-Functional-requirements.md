@@ -1,6 +1,8 @@
 ## Non-Functional requirements
 1. The system should be able to operate in multiple browsers, OS, and devices.
+
 2. The system should have a great response to Its users
+
 3. The User Interface UI should be user friendly(No too much decoration)
 4. The system must ensure privacy by secure passwords of the users such as prompting a user to change his/her password after the first login by default password
 5. The system should be active during working hours.
