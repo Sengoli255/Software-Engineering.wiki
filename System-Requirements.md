@@ -20,4 +20,4 @@
 18. The should allow a manager to update the restaurant staff(ie chefs ).
 19. The system should allow a chef to mark processed orders.
 
-[## LIST OF NON-FUNCTIONAL REQUIREMENT](https://github.com/Sengoli255/Software-Engineering/wiki/Non-Functional-requirements)
+[ LIST OF NON-FUNCTIONAL REQUIREMENT](https://github.com/Sengoli255/Software-Engineering/wiki/Non-Functional-requirements)
