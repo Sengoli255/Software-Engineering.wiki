@@ -1,8 +1,8 @@
 1.	TASK OF THE PROJECT
 i.	PREPARING THE PROJECT BUDGET
-	Feasibility study
-	Analyzing project scope
-	Analyzing tools to be used
+* Feasibility study
+* Analyzing project scope
+* Analyzing tools to be used
 
 ii.	GATHERING SYSTEM AND USER REQUIREMENT
 	Conducting interview/questionnaire to obtain data from user
