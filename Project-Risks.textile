@@ -1,0 +1,22 @@
+SOFTWARE ENGINEERING (CS 335) ASSIGMENT.
+The following are the Risks associated with our project (Restaurant Management System)  broken down in two categories.
+* During the software development project.
+1.A team member falls sick.
+2.An outbreak of a pandemic disease which may lead to lockdown hence no gathering.
+3.Development love affairs among team members in the project example Project Manager and programmer.
+4.The computer of team member corrupts or gets stolen or gets damaged.
+
+* After deployment of the software (during it’s use).
+5.Human error in ordering (choosing an option from the tablet on the table) food in the restaurant example: ordering five plates of ugali instead of two or wrong type of food.
+6.Network problems hindering the mobile money payment method.
+7.Unfaithfulness of customers leading to theft of tablets placed on tables with the software installed.
+
+The following are the ways to manage the risks outlined above according their sequence.
+1.Re assign the task to another team member with the skills and competence or adjust the scheduled delivery deadline.
+2.The use of Teleconferencing applications such as Zoom for holding project meetings.
+3.Declaring a conflict of interest so that measures can be taken to avoid poor performance of tasks.
+4.Backing up the project using tools such as git hub, google drive, one drive etc.
+5.Placing an option to confirm the order before submitting it on the software’s interface.
+6.Placing an alternative payment method example: an option to pay by cash.
+7.Having a camera on the restaurant to watch out on the conduct of the customers.
+
