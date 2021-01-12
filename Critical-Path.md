@@ -8,7 +8,7 @@
 |D| Design System Diagrams|B,c|4|
 |E| Database Design |B|5|
 |F| User Interface Design|C,D,E|5|
-|G| Coding|F,G|20|
+|G| Coding|E,F|20|
 |H|Testing|G|7|
 |I| Documentation |G,H|6|
 
