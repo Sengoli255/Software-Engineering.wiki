@@ -10,7 +10,7 @@
 |F| User Interface Design|C,D,E|5|
 |G| Coding|F,G|20|
 |H|Testing|G|7|
-|I| Documentation |G,H|
+|I| Documentation |G,H|6|
 
 ### The Task Network Diagram
 [[images/image1.png]]
