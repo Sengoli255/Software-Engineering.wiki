@@ -5,7 +5,7 @@
 |A|Planning|A|2|
 |B| Requirement Gathering|B|4|
 |C| Requirement Analysis|C|8|
-|D| Design System Diagrams|B,c|4|
+|D| Design System Diagrams|B,C|4|
 |E| Database Design |B|5|
 |F| User Interface Design|C,D,E|5|
 |G| Coding|E,F|20|
